@@ -1,0 +1,102 @@
+.mobile_header .top_bar_moblie > .container {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(10px, 3vw, 20px);
+}
+
+.mobile_header .top_bar_moblie > .container > :is(.mail_id, .phone_no) {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile_header .top_bar_moblie :is(.mail_id, .phone_no) a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: clamp(11px, 3.25vw, 14px);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.mobile_header .top_bar_moblie :is(.mail_id, .phone_no) i {
+  margin: 0;
+}
+
+/* Match the desktop contact bar, logo row, and menu colors. */
+.mobile_header .top_bar_moblie {
+  background: var(--e-global-color-primary, #2f2b60);
+  padding-block: 10px;
+}
+
+.mobile_header .top_bar_moblie a {
+  color: var(--e-global-color-8e9c9a5, #fff);
+}
+
+.mobile_header .top_bar_moblie a i {
+  color: #fff;
+}
+
+.mobile_header .bottom_content {
+  background: #fff;
+}
+
+.mobile_header .mobile_logo img {
+  width: clamp(140px, 46vw, 170px);
+  max-width: 100%;
+  height: auto;
+}
+
+.mobile_header .hamburger_menu .line {
+  background-color: var(--e-global-color-primary, #2f2b60);
+}
+
+/* Follow the mobile page width instead of Bootstrap's fixed container widths. */
+.mobile_header,
+.mobile_header .top_bar_moblie,
+.mobile_header .bottom_content,
+.mobile_header .top_bar_moblie > .container,
+.mobile_header .bottom_content > .container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+}
+
+.mobile_header .top_bar_moblie > .container,
+.mobile_header .bottom_content > .container {
+  padding-inline: 15px;
+}
+
+.mobile_header.fixed-header .bottom_content.animated {
+  inset-inline: 0;
+}
+.mobile_header .top_bar_moblie .mobile-location {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--e-global-color-8e9c9a5, #fff);
+  font-size: clamp(11px, 3.25vw, 14px);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.mobile_header .top_bar_moblie .mobile-location i {
+  color: #fff;
+}
+
+@media (max-width: 420px) {
+  .mobile_header .top_bar_moblie > .container {
+    gap: clamp(6px, 2vw, 9px);
+    padding-inline: 8px;
+  }
+
+  .mobile_header .top_bar_moblie :is(.mail_id, .phone_no) a,
+  .mobile_header .top_bar_moblie .mobile-location {
+    gap: 3px;
+    font-size: clamp(10px, 2.8vw, 11px);
+  }
+}

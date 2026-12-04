@@ -1,0 +1,801 @@
+.elementor-6444 .elementor-element.elementor-element-ea583db:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-ea583db>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("/homepage-assets/weindprovidersolutions.com/wp-content/uploads/2024/09/home-bg-2.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ea583db>.elementor-background-overlay {
+    background-color: transparent;
+    background-image: linear-gradient(260deg, #FFFFFF38 0%, #F0F3F9 79%);
+    opacity: 1;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ea583db {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 7rem 0rem 7rem 0rem;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b3d78f8 .title_all_box {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b3d78f8 .title_sections .before_title {
+    padding: 0px 0px 12px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b3d78f8 .title_sections .title {
+    padding: 0px 0px 19px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b3d78f8 .title_all_box .title_sections .before_title {
+    text-decoration: none;
+    letter-spacing: 1.3px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b3d78f8 .title_all_box .title_sections .title {
+    font-size: 51px;
+    font-weight: 800;
+    line-height: 66px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b160953 .theme_btn_all {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6db20cf:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-widget-wrap>.elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute) {
+    margin-block-end: 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-element-populated,
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-element-populated>.elementor-background-overlay,
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-background-slideshow {
+    border-radius: 10px 10px 10px 10px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 40px 40px 40px 40px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6db20cf>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c124621 .title_all_box {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c124621 .title_sections .before_title {
+    padding: 0px 0px 12px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c124621 .title_sections .title {
+    padding: 0px 0px 19px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c124621 .title_all_box .title_sections .before_title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 25px;
+    letter-spacing: 1.3px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c124621 .title_all_box .title_sections .title {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-021a0b5 .contact_form_box_all.type_three .contact_form_box_inner.simple_form label i {
+    top: 27px !important;
+    right: 9px !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-021a0b5 .wpcf7-form-control-wrap input,
+.elementor-6444 .elementor-element.elementor-element-021a0b5 select,
+.elementor-6444 .elementor-element.elementor-element-021a0b5 textarea {
+    border-radius: 5px 5px 5px 5px !important;
+    background-color: #F0F3F959 !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-021a0b5 input[type="submit"] {
+    min-width: 100% !important;
+    width: unset !important;
+    margin: auto !important;
+    display: inherit !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-021a0b5 input[type="submit"] {
+    border-radius: 10px 0px 10px 0px !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-cec4fd5:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-cec4fd5>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-cec4fd5 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 60px 0px 60px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-cec4fd5>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-1515f84>.elementor-widget-container {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-1515f84 .client_logo_carousel .swiper-slide .image {
+    text-align: center !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-1515f84 .client_logo_carousel img {
+    opacity: .9;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9a3ebb6 {
+    padding: 100px 0px 70px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-d316df7 .title_all_box {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ece299c {
+    padding: 0px 0px 16px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-f32694a .theme_btn_all {
+    text-align: left !important;
+}
+
+.elementor-bc-flex-widget .elementor-6444 .elementor-element.elementor-element-11e21e1.elementor-column .elementor-widget-wrap {
+    align-items: center;
+}
+
+.elementor-6444 .elementor-element.elementor-element-11e21e1.elementor-column.elementor-element[data-element_type="column"]>.elementor-widget-wrap.elementor-element-populated {
+    align-content: center;
+    align-items: center;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b25aabd>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b25aabd>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-779269f>.elementor-element-populated {
+    padding: 0px 15px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-779269f {
+    z-index: 1;
+}
+
+.elementor-6444 .elementor-element.elementor-element-d06647f>.elementor-element-populated {
+    margin: 0rem 0rem 0rem 0rem;
+    --e-column-margin-right: 0rem;
+    --e-column-margin-left: 0rem;
+    padding: 0px 0px 0px 15px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9ce8dbd {
+    z-index: 0;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9ce8dbd .move_image_absolute img,
+.elementor-6444 .elementor-element.elementor-element-9ce8dbd .move_image_absolute {
+    width: 698px !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9ce8dbd .move_image_absolute img,
+.elementor-6444 .elementor-element.elementor-element-9ce8dbd .move_image_absolute {
+    height: 563px !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9ce8dbd .move_image_absolute {
+    top: 50px !important;
+    right: -100px !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-bf3122f>.elementor-widget-container {
+    padding: 11rem 0rem 0rem 0rem;
+}
+
+.elementor-6444 .elementor-element.elementor-element-346ea7d:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-346ea7d>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F0F3F9;
+}
+
+.elementor-6444 .elementor-element.elementor-element-346ea7d {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 80px 0px 70px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-346ea7d>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-aba07c4 .title_all_box {
+    text-align: center !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-aba07c4 .title_sections p {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-e31b200:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-e31b200>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-e31b200 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 90px 0px 150px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-e31b200>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-088dad5 .description_box {
+    text-align: right !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-088dad5 .description_box p {
+    color: #FFFFFFD9 !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-1d740e5 .title_all_box {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-1d740e5 .title_all_box .title_sections .before_title {
+    color: var( --e-global-color-text);
+}
+
+.elementor-6444 .elementor-element.elementor-element-85f2a15:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-85f2a15>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F0F3F9;
+}
+
+.elementor-6444 .elementor-element.elementor-element-85f2a15>.elementor-background-overlay {
+    background-position: bottom right;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-85f2a15 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin-top: 0em;
+    margin-bottom: 0em;
+    padding: 0px 0px 60px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-52ea318>.elementor-widget-container {
+    margin: -9em 0em 0em 0em;
+    padding: 0px 0px 30px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-db4f469>.elementor-widget-container {
+    margin: -9em 0em 0em 0em;
+    padding: 0px 0px 30px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b1e1d13>.elementor-widget-container {
+    margin: -9em 0em 0em 0em;
+    padding: 0px 0px 30px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9215d3e {
+    padding: 90px 0px 90px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-1d2f5e6>.elementor-element-populated {
+    margin: 0px 25px 0px 0px;
+    --e-column-margin-right: 25px;
+    --e-column-margin-left: 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-8e7e520 .image_boxes.style_three img,
+.elementor-6444 .elementor-element.elementor-element-8e7e520 .image_boxes.style_three {
+    height: 460px !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-5472918 .title_sections .title {
+    padding: 0px 0px 16px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-5472918 .title_sections p {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-aa3ba8e .theme_btn_all {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-b84c9af>.elementor-widget-container {
+    padding: 0px 0px 5px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-71093a5:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-71093a5>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F0F3F9;
+}
+
+.elementor-6444 .elementor-element.elementor-element-71093a5>.elementor-container {
+    max-width: 1160px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-71093a5 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 80px 0px 225px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-71093a5>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-951cd0a {
+    padding: 0px 0px 18px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c08e73f .title_all_box {
+    text-align: center !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c08e73f .title_sections .title {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c08e73f .title_sections p {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ffbeb29:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-6444 .elementor-element.elementor-element-ffbeb29>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ffbeb29>.elementor-element-populated {
+    border-style: solid;
+    border-width: 0px 1px 0px 0px;
+    border-color: #00000017;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 50px 30px 30px 30px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ffbeb29>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-d4c99ed:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-6444 .elementor-element.elementor-element-d4c99ed>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-d4c99ed>.elementor-element-populated {
+    border-style: solid;
+    border-width: 0px 1px 0px 0px;
+    border-color: #00000017;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 50px 30px 30px 30px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-d4c99ed>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-59cf036:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-6444 .elementor-element.elementor-element-59cf036>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-59cf036>.elementor-element-populated {
+    border-style: solid;
+    border-width: 0px 1px 0px 0px;
+    border-color: #00000017;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 50px 30px 30px 30px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-59cf036>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-28b80db:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-6444 .elementor-element.elementor-element-28b80db>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-28b80db>.elementor-element-populated {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 50px 30px 30px 30px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-28b80db>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-eeb1e1a:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-eeb1e1a>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-eeb1e1a {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 90px 0px 85px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-eeb1e1a>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-4e54735 .title_all_box {
+    text-align: center !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-4e54735 .title_sections p {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-4e54735 .title_all_box .title_sections .before_title {
+    color: var( --e-global-color-8e9c9a5);
+}
+
+.elementor-6444 .elementor-element.elementor-element-4e54735 .title_all_box .title_sections .title {
+    color: var( --e-global-color-8e9c9a5);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec .testimonial_box {
+    background: var( --e-global-color-8e9c9a5);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box:hover {
+    background: var( --e-global-color-text);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_one .icon_quotes i,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec .testimonial_box .icon-quote,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box .icon_quotes {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec .testimonial_box .rating ul span {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec .testimonial_box .rating ul span.empty {
+    color: var( --e-global-color-primary);
+    opacity: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_one .testimonial_box .authour_details .details h2,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_two .auth_details h2,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_three .testimonial_box .title,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_four .testimonial_box .client_bx .left_s h2,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box .content_box .authour h2 {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_one .testimonial_box .authour_details .details span,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_two .auth_details span,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_three .testimonial_box p.from,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_four .testimonial_box .client_bx .left_s h6,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box .content_box .authour p {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec .testimonial_box .comment,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec .testimonial_box .description {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box:hover .content_box .rating ul li span,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box:hover .content_box .description,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box:hover .content_box .authour h2,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box:hover .content_box .authour p,
+.elementor-6444 .elementor-element.elementor-element-933135a .testimonial_sec.style_five .testimonial_box:hover .icon_quotes {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-0ebb787 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 80px 0px 70px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0ebb787>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-2706ae9>.elementor-widget-wrap>.elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute) {
+    margin-block-end: 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-a9d7730 .title_all_box {
+    text-align: center !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-a9d7730 .title_sections .title {
+    padding: 0px 0px 31px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-a9d7730 .title_sections p {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0927a83:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-0927a83>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #F0F3F9;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0927a83 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0927a83>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0465c21>.elementor-element-populated {
+    padding: 090px 15px 60px 15px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-e59d59d .title_all_box {
+    text-align: left !important;
+}
+
+.elementor-widget-icon.elementor-view-stacked .elementor-icon {
+    background-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon.elementor-view-framed .elementor-icon,
+.elementor-widget-icon.elementor-view-default .elementor-icon {
+    color: var( --e-global-color-primary);
+    border-color: var( --e-global-color-primary);
+}
+
+.elementor-widget-icon.elementor-view-framed .elementor-icon,
+.elementor-widget-icon.elementor-view-default .elementor-icon svg {
+    fill: var( --e-global-color-primary);
+}
+
+.elementor-6444 .elementor-element.elementor-element-c14b4ef .elementor-icon-wrapper {
+    text-align: start;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0736546:not(.elementor-motion-effects-element-type-background),
+.elementor-6444 .elementor-element.elementor-element-0736546>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0736546 {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 0px 0px 90px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0736546>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-9c8520f>.elementor-element-populated {
+    padding: 50px 15px 0px 15px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-e14838f {
+    padding: 0px 0px 30px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-c34c5b7>.elementor-element-populated {
+    padding: 0px 10px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ef31237>.elementor-element-populated {
+    padding: 0px 0px 0px 10px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6530123>.elementor-widget-container {
+    padding: 7px 0px 0px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-96407c3>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-96407c3 .description_box {
+    text-align: left !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-41b7adf:not(.elementor-motion-effects-element-type-background)>.elementor-widget-wrap,
+.elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-widget-wrap>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: #FFFFFF;
+}
+
+.elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-element-populated {
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #F0F3F9;
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    margin: -19em 0em 0em 0em;
+    --e-column-margin-right: 0em;
+    --e-column-margin-left: 0em;
+    padding: 40px 40px 40px 40px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-element-populated,
+.elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-element-populated>.elementor-background-overlay,
+.elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-background-slideshow {
+    border-radius: 17px 17px 17px 17px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-element-populated>.elementor-background-overlay {
+    transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+}
+
+.elementor-6444 .elementor-element.elementor-element-0197c6d .title_all_box {
+    text-align: center !important;
+}
+
+.elementor-6444 .elementor-element.elementor-element-cb82ed1>.elementor-widget-container {
+    padding: 0px 0px 46px 0px;
+}
+
+.elementor-6444 .elementor-element.elementor-element-cb82ed1 input[type="submit"] {
+    min-width: 100% !important;
+    width: unset !important;
+    margin: auto !important;
+    display: inherit !important;
+}
+
+@media(max-width:1024px) {
+    .elementor-6444 .elementor-element.elementor-element-346ea7d {
+        padding: 70px 0px 60px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-e31b200 {
+        padding: 90px 0px 80px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-85f2a15 {
+        padding: 90px 0px 40px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-52ea318>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-db4f469>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-b1e1d13>.elementor-widget-container {
+        margin: 0px 0px 0px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-1d2f5e6>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-1969991>.elementor-element-populated {
+        margin: 0px 0px 0px 0px;
+        --e-column-margin-right: 0px;
+        --e-column-margin-left: 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-eeb1e1a {
+        padding: 70px 0px 70px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-0736546 {
+        padding: 90px 0px 90px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-9c8520f>.elementor-element-populated {
+        padding: 0px 15px 50px 15px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-41b7adf>.elementor-element-populated {
+        margin: 0px 15px 0px 15px;
+        --e-column-margin-right: 15px;
+        --e-column-margin-left: 15px;
+        padding: 30px 20px 30px 20px;
+    }
+}
+
+@media(min-width:768px) {
+    .elementor-6444 .elementor-element.elementor-element-9b58d18 {
+        width: 54.209%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-a10e7d4 {
+        width: 11.921%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-f3c0f38 {
+        width: 34.724%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-11e21e1 {
+        width: 65.185%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-fd4c487 {
+        width: 33.818%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-6e1f6a7 {
+        width: 66.182%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-be528d3 {
+        width: 20%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-8194d95 {
+        width: 59.333%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-32ee68e {
+        width: 20%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-9c8520f {
+        width: 48.07%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-41b7adf {
+        width: 51.93%;
+    }
+}
+
+@media(max-width:1024px) and (min-width:768px) {
+    .elementor-6444 .elementor-element.elementor-element-625e610 {
+        width: 100%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-b25aabd {
+        width: 100%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-11101f4 {
+        width: 50%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-c438030 {
+        width: 50%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-f7d3d7d {
+        width: 50%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-1d2f5e6 {
+        width: 100%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-1969991 {
+        width: 100%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-0465c21 {
+        width: 100%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-9c8520f {
+        width: 100%;
+    }
+    .elementor-6444 .elementor-element.elementor-element-41b7adf {
+        width: 100%;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-6444 .elementor-element.elementor-element-5e2330c {
+        padding: 0px 0px 14px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-e31b200 {
+        padding: 60px 0px 50px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-088dad5 .description_box {
+        text-align: left !important;
+    }
+    .elementor-6444 .elementor-element.elementor-element-85f2a15 {
+        padding: 70px 0px 40px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-0927a83 {
+        padding: 0px 0px 0px 0px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-0465c21>.elementor-element-populated {
+        padding: 70px 15px 60px 15px;
+    }
+    .elementor-6444 .elementor-element.elementor-element-0736546 {
+        padding: 70px 0px 70px 0px;
+    }
+}

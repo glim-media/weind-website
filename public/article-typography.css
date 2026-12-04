@@ -1,0 +1,64 @@
+/* Typography for individual blog articles. */
+.blog_single_pageheader.page_header_default .page_header_content {
+  padding-block: clamp(44px, 7vw, 84px) clamp(30px, 4vw, 48px);
+}
+
+.blog_single_pageheader .title_page .main_tit.article-title {
+  max-width: 28ch;
+  margin: 0;
+  color: inherit;
+  font-size: clamp(27px, 3.6vw, 42px);
+  font-family: Inter, sans-serif;
+  font-weight: 550;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  overflow-wrap: break-word;
+}
+
+.blog_single_details_outer .post_single_content {
+  font-size: 16px;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.blog_single_details_outer .post_single_content :is(p, li) {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.blog_single_details_outer .post_single_content :is(h2, h3, h4, h5, h6) {
+  margin: 1.35em 0 0.5em;
+  font-family: Inter, sans-serif;
+  font-weight: 550;
+  line-height: 1.32;
+  letter-spacing: normal;
+}
+
+.blog_single_details_outer .post_single_content h2 {
+  font-size: clamp(20px, 2vw, 24px);
+}
+
+.blog_single_details_outer .post_single_content h3 {
+  font-size: clamp(17px, 1.6vw, 20px);
+}
+
+.blog_single_details_outer .post_single_content :is(h4, h5, h6) {
+  font-size: 17px;
+}
+
+.blog_single_details_outer .post_single_content > :first-child {
+  margin-top: 0;
+}
+
+body.single-post #secondary .widget-title {
+  font-size: 19px;
+  font-family: Inter, sans-serif;
+  font-weight: 550;
+  line-height: 1.35;
+}
+
+/* WordPress sometimes wraps an entire heading in a bold tag. */
+.blog_single_details_outer .post_single_content :is(h2, h3, h4, h5, h6) :is(strong, b) {
+  font-family: inherit;
+  font-weight: inherit;
+}

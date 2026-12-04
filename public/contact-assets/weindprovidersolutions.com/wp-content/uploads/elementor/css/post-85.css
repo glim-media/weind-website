@@ -1,0 +1,43 @@
+.elementor-85 .elementor-element.elementor-element-fc937e3 .header .header_logo_box img {
+    width: 170px !important;
+    min-width: 170px !important;
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .top_bar {
+    background: var( --e-global-color-primary);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .top_bar .top_inner .common_css .contntent i {
+    color: var( --e-global-color-secondary);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .top_bar .top_inner .common_css .contntent .text>small {
+    color: var( --e-global-color-8e9c9a5);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .top_bar .top_inner .common_css .contntent .text span,
+.elementor-85 .elementor-element.elementor-element-fc937e3 .top_bar .top_inner .common_css .contntent .text a {
+    color: var( --e-global-color-8e9c9a5);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .header .header_content_collapse .navigation_menu .navbar_nav li a.nav-link {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .header .header_content_collapse .navigation_menu .navbar_nav li .dropdown-btn span:before,
+.elementor-85 .elementor-element.elementor-element-fc937e3 .header .header_content_collapse .navigation_menu .navbar_nav li .fa-angle-down {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .header .header_content_collapse .header_right_content .search-toggler {
+    color: var( --e-global-color-primary);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .theme-btn.one {
+    color: var( --e-global-color-8e9c9a5);
+    background: var( --e-global-color-primary);
+}
+
+.elementor-85 .elementor-element.elementor-element-fc937e3 .header .header_content_collapse .header_right_content .contact-toggler::before {
+    background: var( --e-global-color-primary);
+}
