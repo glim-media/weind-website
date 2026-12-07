@@ -750,6 +750,7 @@
     <link rel='stylesheet' id='elementor-gf-local-roboto-css' href='/homepage-assets/weindprovidersolutions.com/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1742545261' media='all' />
     <link rel='stylesheet' id='elementor-gf-local-robotoslab-css' href='/homepage-assets/weindprovidersolutions.com/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1742545271' media='all' />
     <script id="jquery-core-js" src="/homepage-assets/weindprovidersolutions.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="creote-smoothscroll-js" src="/creote-addons/js/smoothscroll.js?v=3"></script>
     <script id="jquery-migrate-js" src="/homepage-assets/weindprovidersolutions.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 
     <!-- Google tag (gtag.js) snippet added by Site Kit -->
@@ -792,6 +793,8 @@
 <link rel="stylesheet" href="/mobile-header.css">
 <link rel="stylesheet" href="/services-dropdown.css">
 <link rel="stylesheet" href="/site-header.css">
+<link rel="stylesheet" href="/site-scroll.css">
+<link rel="stylesheet" href="/site-refinements.css">
 </head>
 
 <body class="home wp-singular page-template page-template-template-homepage page-template-template-homepage-php page page-id-6444 wp-theme-creote right-sidebar scrollbarcolor page-home-default header_custom_style_for_all no_footer_sticky_body creote elementor-default elementor-kit-7 elementor-page elementor-page-6444">
@@ -1227,8 +1230,8 @@
                                                             <div class="title_sections left">
                                                                 <div class="before_title">
                                                                     Personalized, Better &amp; Reliable! </div>
-                                                                <div class="title">
-                                                                    Committed To <br> Caring For You </div>
+                                                                <h1 class="title homepage-hero-title">
+                                                                    Committed To <br> Caring For You </h1>
                                                                 <p>Our tech-driven services and solutions assist providers, payers, pharmaceutical companies, and clinical research organizations in boosting efficiency, lowering costs, speeding up cash flow,
                                                                     and maximizing revenue.</p>
                                                             </div>
@@ -1239,7 +1242,7 @@
                                                 </div>
                                                 <div class="elementor-element elementor-element-b160953 elementor-widget elementor-widget-creote-themebtns-v1" data-id="b160953" data-element_type="widget" data-e-type="widget" data-widget_type="creote-themebtns-v1.default">
                                                     <div class="elementor-widget-container">
-                                                        <div class="theme_btn_all color_one"> <a href="#" target=&quot;_blank&quot; rel=&quot;nofollow&quot; class="theme-btn one"> Enroll Now </a> </div>
+                                                        <div class="theme_btn_all color_one"> <a href="#book-appointment" class="theme-btn one">Book an Appointment</a> </div>
                                                     </div>
                                                 </div>
                                             </div>
@@ -1248,7 +1251,7 @@
                                             <div class="elementor-widget-wrap">
                                             </div>
                                         </div>
-                                        <div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-6db20cf elementor-invisible" data-id="6db20cf" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeInLeft&quot;}">
+                                        <div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-6db20cf elementor-invisible" id="book-appointment" data-id="6db20cf" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;animation&quot;:&quot;fadeInLeft&quot;}">
                                             <div class="elementor-widget-wrap elementor-element-populated">
                                                 <div class="elementor-element elementor-element-c124621 elementor-widget elementor-widget-creote-title-v1" data-id="c124621" data-element_type="widget" data-e-type="widget" data-widget_type="creote-title-v1.default">
                                                     <div class="elementor-widget-container">
@@ -1276,23 +1279,23 @@
                                                                             <p role="status" aria-live="polite" aria-atomic="true"></p>
                                                                             <ul></ul>
                                                                         </div>
-                                                                        <form action="/#wpcf7-f4761-p6444-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+                                                                        <form action="/#wpcf7-f4761-p6444-o1" method="post" class="wpcf7-form init" aria-label="Appointment request" novalidate="novalidate" data-status="init">
                                                                             <fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="4761" /><input type="hidden" name="_wpcf7_version" value="6.1.6" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden"
                                                                                     name="_wpcf7_unit_tag" value="wpcf7-f4761-p6444-o1" /><input type="hidden" name="_wpcf7_container_post" value="6444" /><input type="hidden" name="_wpcf7_posted_data_hash"
                                                                                     value="" />
                                                                             </fieldset>
                                                                             <p><label><br />
-<span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Enter Your Name" value="" type="text" name="your-name" /></span><br />
+<span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Enter Your Name" value="" type="text" name="your-name" aria-label="Your name" /></span><br />
 <i class="fa fa-user"></i><br />
 </label>
                                                                             </p>
                                                                             <p><label><br />
-<span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Enter Your Email" value="" type="email" name="your-email" /></span><br />
+<span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Enter Your Email" value="" type="email" name="your-email" aria-label="Your email" /></span><br />
 <i class="fa fa-envelope"></i><br />
 </label>
                                                                             </p>
                                                                             <p><label><br />
-<span class="wpcf7-form-control-wrap" data-name="your-subject"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Enter Your Subject" value="" type="text" name="your-subject" /></span><br />
+<span class="wpcf7-form-control-wrap" data-name="your-subject"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Enter Your Subject" value="" type="text" name="your-subject" aria-label="Subject" /></span><br />
 <i class="fa fa-folder"></i><br />
 </label>
                                                                             </p>
@@ -3037,8 +3040,7 @@
     <script id="creote-main-js" src="/homepage-assets/weindprovidersolutions.com/wp-content/themes/creote/assets/js/main.js?ver=1.0.0"></script>
     <script id="creote-sticky-desktop-js" src="/homepage-assets/weindprovidersolutions.com/wp-content/plugins/creote-addons/assets/js/sticky-header-desktop.js?ver=1.0.0"></script>
     <script id="creote-sticky-mobile-js" src="/homepage-assets/weindprovidersolutions.com/wp-content/plugins/creote-addons/assets/js/sticky-header-mobile.js?ver=1.0.0"></script>
-    <script id="creote-smoothscroll-js" src="/creote-addons/js/smoothscroll.js?v=2"></script>
-    <script id="creote-core-script-js" src="/homepage-assets/weindprovidersolutions.com/wp-content/plugins/creote-addons/assets/js/creote-elemetor-extension.js?ver=1796377144"></script>
+    <script id="creote-core-script-js" src="/homepage-assets/weindprovidersolutions.com/wp-content/plugins/creote-addons/assets/js/creote-elemetor-extension.js?v=weind-motion-restored"></script>
     <script id="wcqv_frontend_js-js-extra">
         var MyAjax = {
             "ajaxurl": "https://weindprovidersolutions.com/wp-admin/admin-ajax.php"

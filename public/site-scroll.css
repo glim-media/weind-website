@@ -1,0 +1,21 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body [data-aos],
+  body .elementor-element.animated,
+  body .elementor-invisible {
+    animation: none !important;
+    transition: none !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

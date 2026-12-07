@@ -1,0 +1,112 @@
+/* Page refinements using the existing Creote palette and page templates. */
+:root {
+  --weind-accent: var(--e-global-color-primary, #302c61);
+  --weind-surface-border: #e5e4ee;
+}
+
+/* Make the homepage introduction and appointment card read as one section. */
+.elementor-6444 .elementor-element.elementor-element-ea583db .title_sections p {
+  max-width: 62ch;
+  line-height: 1.65;
+}
+
+.elementor-6444 .elementor-element.elementor-element-ea583db .homepage-hero-title {
+  margin: 0;
+  color: inherit;
+  text-wrap: balance;
+}
+
+.elementor-6444 .elementor-element.elementor-element-6db20cf > .elementor-element-populated {
+  border: 1px solid var(--weind-surface-border);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgb(48 44 97 / 9%);
+}
+
+#book-appointment {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: 767px) {
+  .elementor-6444 .elementor-element.elementor-element-ea583db {
+    padding: 48px 14px 34px;
+  }
+
+  .elementor-6444 .elementor-element.elementor-element-b3d78f8 .title_all_box .title_sections .homepage-hero-title {
+    font-size: clamp(32px, 6.4vw, 46px);
+    line-height: 1.16;
+    letter-spacing: -.02em;
+  }
+
+  .elementor-6444 .elementor-element.elementor-element-b3d78f8 .homepage-hero-title br {
+    display: none;
+  }
+
+  .elementor-6444 .elementor-element.elementor-element-a10e7d4 {
+    display: none;
+  }
+
+  .elementor-6444 .elementor-element.elementor-element-6db20cf > .elementor-element-populated {
+    margin-top: 22px;
+    padding: clamp(18px, 5vw, 32px);
+  }
+}
+
+/* Give inner pages a shorter transition from the banner into the content. */
+#wrapper_full .page_header_default:not(.blog_single_pageheader) .page_header_content {
+  padding-block: clamp(52px, 8vw, 92px) clamp(36px, 6vw, 62px);
+}
+
+#wrapper_full .page_header_default:not(.blog_single_pageheader) .title_page {
+  font-size: clamp(32px, 4.6vw, 52px);
+  line-height: 1.16;
+  overflow-wrap: break-word;
+}
+
+/* Use the same corners and restrained interaction across content cards. */
+#content .service_post.style_one .service_content,
+#content .service_box.style_one .service_content {
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgb(48 44 97 / 6%);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+#content :is(.service_post, .service_box):is(:hover, :focus-within) .service_content {
+  border-color: #b8b1d5;
+  box-shadow: 0 6px 20px rgb(48 44 97 / 10%);
+}
+
+#content .news_box.blog_classic > .image {
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+}
+
+#content .news_box.blog_classic .content_box .title a {
+  font-size: clamp(20px, 2.5vw, 27px);
+  line-height: 1.3;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+/* Give fields an obvious focus state and keep buttons comfortably tappable. */
+#content .wpcf7-form .wpcf7-form-control-wrap :is(input:not([type="file"]), textarea, select) {
+  border: 1px solid var(--weind-surface-border);
+  border-radius: 8px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+#content .wpcf7-form .wpcf7-form-control-wrap :is(input, textarea, select):focus {
+  border-color: var(--weind-accent);
+  outline: 2px solid transparent;
+  box-shadow: 0 0 0 3px rgb(48 44 97 / 13%);
+}
+
+#content :is(.wpcf7-submit, a.theme-btn.one) {
+  min-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #content .service_content,
+  #content .wpcf7-form .wpcf7-form-control-wrap :is(input, textarea, select) {
+    transition: none;
+  }
+}

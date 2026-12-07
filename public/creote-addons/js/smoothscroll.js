@@ -7,13 +7,13 @@ Licensed under the terms of the MIT license.
 ! function() {
     var s, i, c, a, o = {
             frameRate: 170,
-            animationTime: 500,
-            stepSize: 110,
+            animationTime: 380,
+            stepSize: 100,
             pulseAlgorithm: !0,
             pulseScale: 4,
             pulseNormalize: 1,
             accelerationDelta: 50,
-            accelerationMax: 1.6,
+            accelerationMax: 1,
             keyboardSupport: !0,
             arrowScroll: 50,
             fixedBackground: !0,
@@ -304,7 +304,7 @@ Licensed under the terms of the MIT license.
         G = /mobile/i.test(I),
         J = /Windows NT 6.1/i.test(I) && /rv:11/i.test(I),
         Q = U && (/Version\/8/i.test(I) || /Version\/9/i.test(I)),
-        Z = (W || U || J) && !G,
+        Z = (W || U || J) && !G && !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
         ee = !1;
     try {
         window.addEventListener("test", null, Object.defineProperty({}, "passive", {
