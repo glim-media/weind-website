@@ -1,0 +1,127 @@
+/* Shared branding for the desktop header and compact navigation. */
+#wrapper_full {
+  --weind-header-purple: var(--e-global-color-primary, #2f2b60);
+  --weind-header-border: #eae7f2;
+  --weind-header-hover: #f3f1fa;
+  --weind-header-gutter: clamp(16px, 4vw, 60px);
+}
+
+#wrapper_full #header_contents .top_bar.style_one .large-container,
+#wrapper_full :is(#header_contents, .sticky_header_main) .header_default > .large-container {
+  width: 100%;
+  max-width: 1480px;
+  margin-inline: auto;
+  padding-inline: var(--weind-header-gutter);
+}
+
+#wrapper_full :is(#header_contents, .sticky_header_main) .header_default {
+  background: #fff;
+  border-bottom: 1px solid var(--weind-header-border);
+}
+
+@media (min-width: 993px) {
+  #wrapper_full .header_default .header_content_collapse {
+    gap: clamp(8px, 1.4vw, 24px);
+  }
+
+  #wrapper_full .header_default .navbar_nav > li > a.nav-link {
+    font-weight: 600;
+  }
+
+  #wrapper_full .header_default .navbar_nav > li:is(.current-menu-item, .current-menu-ancestor) > a.nav-link span {
+    text-decoration: underline;
+    text-decoration-color: #9a8ec6;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 7px;
+  }
+
+  #wrapper_full .header_default .header_right_content .theme-btn.one {
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+
+  #wrapper_full .header_default .header_right_content .search-toggler {
+    border-radius: 8px;
+  }
+}
+
+#wrapper_full .mobile_header .bottom_content {
+  padding-block: 8px;
+  border-bottom: 1px solid var(--weind-header-border);
+}
+
+#wrapper_full .mobile_header .bottom_content > .container {
+  padding-inline: var(--weind-header-gutter);
+}
+
+#wrapper_full .mobile_header .bottom_content > .container > .d-flex {
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+}
+
+#wrapper_full .mobile_header .bottom_content .d-flex > :is(.mobile_logo, .weind-mobile-actions),
+#wrapper_full .mobile_header .bottom_content .mobile_logo .logo_box {
+  min-width: 0;
+}
+
+#wrapper_full .mobile_header .weind-mobile-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+#wrapper_full .mobile_header .weind-mobile-actions .nav_menu_mb {
+  height: auto;
+}
+
+#wrapper_full .mobile_header .weind-mobile-actions .hamburger_menu {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 4px;
+  top: auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--weind-header-border);
+  border-radius: 9px;
+  background: var(--weind-header-hover);
+  cursor: pointer;
+}
+
+#wrapper_full .mobile_header .weind-mobile-actions .hamburger_menu .line {
+  width: 19px;
+  margin: 0;
+}
+
+#wrapper_full .mobile_header .weind-mobile-actions .hamburger_menu::before {
+  display: none;
+}
+
+#wrapper_full :is(.header_default, .mobile_header) :is(a, button):focus-visible {
+  outline: 2px solid #7464a9;
+  outline-offset: 3px;
+}
+
+.weind-tablet-contact {
+  display: none;
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+  #wrapper_full .mobile_header .bottom_content > .container > .d-flex {
+    min-height: 60px;
+  }
+
+  #wrapper_full .mobile_header .weind-tablet-contact {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 16px;
+    border-radius: 8px;
+    background: var(--weind-header-purple);
+    color: #fff;
+    font-weight: 600;
+  }
+}
