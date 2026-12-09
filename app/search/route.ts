@@ -28,7 +28,6 @@ export async function GET(request: Request) {
   const results = matches.map(({ href, title }) => `<li class="mb-3"><a href="${href}">${escapeHtml(title)}</a></li>`).join("");
   const page = template.replace("<title>Management - WeInd Provider Solution</title>", "<title>Search - WeInd Provider Solution</title>")
     .replace(/<link rel="canonical"[^>]*>/, '<meta name="robots" content="noindex">')
-    .replace(/(<span class="main_tit">|<li class="active">)Management(?=<)/g, "$1Search")
     .replace(/<main class="auto-container"[\s\S]*?<\/main>/, () => `<main class="auto-container py-5">
       <form role="search" method="get" action="/search/"><label for="search-query">Search the website</label>
       <input id="search-query" type="search" name="s" value="${escapeHtml(query)}" required>
