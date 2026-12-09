@@ -219,7 +219,6 @@
         updateProgress();
         $(window).on('scroll', updateProgress);
         var offset = 250;
-        var duration = 550;
         jQuery(window).on('scroll', function() {
             if (jQuery(this).scrollTop() > offset) {
                 jQuery('.prgoress_indicator').addClass('active-progress');
@@ -229,9 +228,27 @@
         });
         jQuery('.prgoress_indicator').on('click', function(event) {
             event.preventDefault();
-            jQuery('html, body').animate({
-                scrollTop: 0
-            }, duration);
+            var distance = window.scrollY;
+
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+                window.scrollTo({ top: 0, behavior: "instant" });
+
+            } else {
+
+                jQuery({ position: distance }).animate({ position: 0 }, {
+
+                    duration: Math.min(1500, Math.max(750, distance * 0.4)),
+
+                    step: function(position) {
+
+                        window.scrollTo({ top: position, behavior: "instant" });
+
+                    }
+
+                });
+
+            }
             return false;
         });
     }

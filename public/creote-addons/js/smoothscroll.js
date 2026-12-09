@@ -7,10 +7,10 @@ Licensed under the terms of the MIT license.
 ! function() {
     var s, i, c, a, o = {
             frameRate: 170,
-            animationTime: 380,
-            stepSize: 100,
+            animationTime: 420,
+            stepSize: 72,
             pulseAlgorithm: !0,
-            pulseScale: 4,
+            pulseScale: 2.5,
             pulseNormalize: 1,
             accelerationDelta: 50,
             accelerationMax: 1,
